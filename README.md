@@ -12,7 +12,7 @@ Requirements:
 
 # repair_agent_cloud.py
 Description:
-  The YandexGPT language model (LLM) is used to analyze user requests, invoke tools, 
+  The YandexGPT language model (LLM) is used to analyze user requests, invoke tools
 and generate the final result.
 
 Requirements:
